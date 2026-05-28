@@ -1,0 +1,27 @@
+# SQLite Database
+backend/airline.db
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+backend/__pycache__/
+
+# Node / Package Files
+node_modules/
+frontend/node_modules/
+
+# Production Builds
+dist/
+frontend/dist/
+dist-ssr/
+
+# Logs
+*.log
+logs/
+
+# IDE / System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
